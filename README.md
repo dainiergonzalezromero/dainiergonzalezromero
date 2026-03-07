@@ -122,10 +122,7 @@ Mi objetivo es contribuir al avance de la **Transformación Digital** en sectore
 
 *   📧 **Correo institucional:** [dainier.gonzalez@cs.uns.edu.ar](mailto:dainier.gonzalez@cs.uns.edu.ar)
 *   🌐 **Web de investigación:** [icic.conicet.gov.ar](http://icic.conicet.gov.ar) *(Instituto de Ciencias e Ingeniería de la Computación - CONICET)*
-*   💼 **LinkedIn:** [Tu Perfil de LinkedIn] *(<-- ¡IMPORTANTE! Crea y enlaza tu perfil)*
-*   🔗 **ORCID:** [0000-0002-XXXX-XXXX] *(<-- Muy recomendable para académicos)*
+*   💼 **LinkedIn:** [[Tu Perfil de LinkedIn] *(<-- ¡IMPORTANTE! Crea y enlaza tu perfil)*](https://www.linkedin.com/in/dainier-gonz%C3%A1lez-romero-b3656417a/)
+*   🔗 **ORCID:** [0000-0002-2932-4389]
 *   📍 **Ubicación:** Bahía Blanca, Buenos Aires, Argentina.
 
-<p align="center">
-  <i>Última actualización basada en CV: Marzo 2026</i>
-</p>
