@@ -116,15 +116,6 @@ Mi objetivo es contribuir al avance de la **Transformación Digital** en sectore
 
 ---
 
-## 📊 Actividad en GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dainiergonzalezromero&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="Estadísticas de GitHub" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dainiergonzalezromero&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Lenguajes más usados" width="38%" />
-</p>
-
----
-
 ## 📫 Contacto y Redes
 
 ¿Interesado en colaborar en algún proyecto de investigación, discutir sobre IoT o procesamiento de señales? ¡No dudes en contactarme!
