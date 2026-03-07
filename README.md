@@ -12,10 +12,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Beca-Internal%20Doctoral%20CONICET%20(2022%20--%20Present)-success" alt="Beca CONICET">
-  <img src="https://img.shields.io/badge/Investigación-IoT%20Cognitiva%20%26%20Redes%20Definidas%20por%20Software%20(SDN)-informational" alt="Research">
-  <a href="[https://orcid.org/](https://orcid.org/0000-0002-2932-4389)"><img src="https://img.shields.io/badge/ORCID-0000--0002--XXXX--XXXX-green" alt="ORCID"></a> 
-  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/dainier-gonz%C3%A1lez-romero-b3656417a/)"><img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Beca-Internal%20Doctoral%20CONICET%20(2022--Present)-success" alt="Beca CONICET">
+  <img src="https://img.shields.io/badge/Research-IoT%20Cognitiva%20%26%20SDN-informational" alt="Research">
+  
+  <a href="https://orcid.org/0000-0002-2932-4389">
+    <img src="https://img.shields.io/badge/ORCID-0000--0002--2932--4389-A6CE39?logo=orcid&logoColor=white" alt="ORCID">
+  </a>
+
+  <a href="https://www.linkedin.com/in/dainier-gonz%C3%A1lez-romero-b3656417a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Dainier%20González%20Romero-0077B5?logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
 </p>
 
 ---
