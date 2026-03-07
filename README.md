@@ -1,4 +1,4 @@
-<h1 align="center">👨‍💻 Hola, soy Dainier (Dany) González Romero</h1>
+<h1 align="center">👨‍💻 Hola, soy Dainier González Romero</h1>
 
 <p align="center">
   <a href="mailto:dainier.gonzalez@cs.uns.edu.ar"><img src="https://img.shields.io/badge/Email-dainier.gonzalez%40cs.uns.edu.ar-blue?style=flat&logo=gmail" alt="Email"></a>
