@@ -1,80 +1,81 @@
-<h1 align="center">¡Hola, soy Dany! 👋</h1>
+<h1 align="center">¡Hola! Soy Dainier (Dany) González Romero 👋</h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dainiergonzalezromero&label=Perfil%20Visto&color=0e75b6&style=flat" alt="dainiergonzalezromero" />
 </p>
 
 <p align="center">
-  <strong>Candidato a Doctor | Investigador en Redes | Desarrollador C++ & Python</strong>
+  <strong>Ingeniero en Telecomunicaciones | Candidato a Doctor en Ingeniería (UNS / ICIC-CONICET)</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dainiergonzalezromero"><img src="https://img.shields.io/github/followers/dainiergonzalezromero?label=Follow&style=social" alt="GitHub Followers"></a>
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/Status-Investigando-blue" alt="Status: Investigando">
+  <img src="https://img.shields.io/badge/Status-Beca%20Interna%20Doctoral%20CONICET-blue" alt="Status">
+  <img src="https://img.shields.io/badge/Focus-IoT%20Cognitiva%20%26%20SDN-orange" alt="Focus">
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License"></a>
 </p>
 
 ---
 
-### 📝 Sobre mí
+### 🎓 Trayectoria e Investigación
 
-> **"Optimización de redes inalámbricas mediante simulación avanzada y arquitecturas de nueva generación."**
+> **"Diseño y desarrollo de ecosistemas digitales para la IoT cognitiva mediante Redes Definidas por Software (SDN)."**
 
-Soy un investigador enfocado en el área de redes y comunicaciones. Mi trabajo principal gira en torno a la **Calidad de Servicio (QoS)** en entornos WiFi, utilizando herramientas de simulación de alto nivel para resolver problemas de congestión y eficiencia de tráfico.
+[cite_start]Actualmente desarrollo mi **Doctorado en Ingeniería** en la Universidad Nacional del Sur[cite: 13]. [cite_start]Mi investigación se centra en la planificación de redes inteligentes y la optimización de tráfico.
 
-- 🔭 **Proyecto actual:** Desarrollo y mantenimiento de [WiFi-QoS-NS3](https://github.com/dainiergonzalezromero/WiFi-QoS-NS3), una herramienta para simulaciones precisas en el estándar 802.11.
-- 🌱 **En constante aprendizaje:** Explorando el mundo de **SDWN** (Software-Defined Wireless Networking) y la integración de IA en la gestión de recursos de red.
-- 💬 **Hablemos de:** Simulación en **NS-3**, protocolos de capa MAC, C++ moderno y el ecosistema Linux.
-- ⚡ **Dato curioso:** Mi café se enfría mientras espero que terminen de correr las trazas de simulación de 50 nodos.
+- [cite_start]🔬 **Líneas de Investigación:** IoT, Inteligencia Artificial, Machine Learning y Procesamiento de Señales Biomédicas (EEG/ECG)[cite: 31, 32].
+- 🔭 **Proyecto Destacado:** Trabajo activamente en el simulador **WiFi-QoS-NS3** para modelar la calidad de servicio en entornos inalámbricos complejos.
+- [cite_start]🏫 **Docencia:** Ayudante de Docencia en la UNS (Técnicas de Diseño Digital) y anteriormente en la Universidad de Oriente[cite: 46, 49, 51].
+- [cite_start]🏆 **Reconocimientos:** Premio al Mérito Científico y Premio Provincial CITMA[cite: 113, 114].
 
 ---
 
-### 🛠️ Stack Tecnológico
+### 🛠️ Habilidades Técnicas
 
 <table align="center">
   <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++" />
-      <br />C++
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=cpp,c,py" alt="Languages" />
+      <br /><strong>Lenguajes</strong><br />C/C++, Python
     </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" />
-      <br />Python
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=matlab,dart,flutter" alt="Dev" />
+      <br /><strong>Desarrollo</strong><br />MATLAB, Flutter
     </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" />
-      <br />Linux
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=linux,git,latex" alt="Tools" />
+      <br /><strong>Entorno</strong><br />Linux, Git, LaTeX
     </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
-      <br />Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=latex" width="40" height="40" alt="LaTeX" />
-      <br />LaTeX
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=arduino,html,css" alt="Web/HW" />
+      <br /><strong>Hardware/Web</strong><br />Arduino, HTML/CSS
     </td>
   </tr>
 </table>
 
 ---
 
-### 📊 Mis Estadísticas de GitHub
+### 📑 Publicaciones Seleccionadas
+
+* [cite_start]**EEG Feature Extraction:** *Feature extraction of EEG signals in the time-frequency domain for BCI.* (JTAIT, 2024)[cite: 54, 55].
+* [cite_start]**Deep Learning en Salud:** *Detection of myocardial infarction using multi-lead ECG and a deep CNN model.* (AmI-TIC, 2024)[cite: 56].
+* [cite_start]**Robótica Médica:** *Exoesqueleto robótico para la rehabilitación del miembro superior.* (Revista de Ingeniería Mecánica, 2020)[cite: 58].
+
+---
+
+### 📊 Actividad en GitHub
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dainiergonzalezromero&show_icons=true&theme=radical&hide_border=true" alt="Estadísticas de Dany" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dainiergonzalezromero&layout=compact&theme=radical&hide_border=true" alt="Lenguajes más usados" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dainiergonzalezromero&show_icons=true&theme=radical&hide_border=true" alt="Estadísticas" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dainiergonzalezromero&layout=compact&theme=radical&hide_border=true" alt="Lenguajes" />
 </p>
 
 ---
 
-### 🤝 Contribuciones y Contacto
-
-¡Siempre estoy abierto a colaborar en proyectos de investigación o herramientas de red open source!
-
-* **GitHub Issues:** Si encuentras un bug en mis repositorios, ¡abre un issue!
-* **LinkedIn:** [Tu Nombre de Usuario](https://linkedin.com/in/tu-perfil)
-* **Portfolio:** [dainiergonzalezromero.github.io](https://dainiergonzalezromero.github.io)
+### 📫 Conectemos
+- [cite_start]📧 **Email:** [dainier.gonzalez@cs.uns.edu.ar](mailto:dainier.gonzalez@cs.uns.edu.ar) [cite: 11]
+- [cite_start]🌐 **Web Institucional:** [icic.conicet.gov.ar](http://icic.conicet.gov.ar) [cite: 11]
+- [cite_start]📍 **Ubicación:** Bahía Blanca, Argentina [cite: 8]
 
 <p align="right">
-  <i>"Simulating the future of wireless networks, one packet at a time."</i>
+  <i>Última actualización: Marzo 2026</i>
 </p>
