@@ -12,18 +12,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Beca-Internal%20Doctoral%20CONICET%20(2022--Present)-success" alt="Beca CONICET">
-  <img src="https://img.shields.io/badge/Research-IoT%20Cognitiva%20%26%20SDN-informational" alt="Research">
+  <img src="https://img.shields.io/badge/Beca-CONICET%20Doctoral%20Fellowship-success?style=for-the-badge" alt="Beca CONICET">
+  <img src="https://img.shields.io/badge/Research-Cognitive%20IoT%20%26%20SDN-blue?style=for-the-badge" alt="Research">
   
   <a href="https://orcid.org/0000-0002-2932-4389">
-    <img src="https://img.shields.io/badge/ORCID-0000--0002--2932--4389-A6CE39?logo=orcid&logoColor=white" alt="ORCID">
+    <img src="https://img.shields.io/badge/ORCID-0000--0002--2932--4389-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
   </a>
 
   <a href="https://www.linkedin.com/in/dainier-gonz%C3%A1lez-romero-b3656417a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Dainier%20González%20Romero-0077B5?logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Dainier%20González%20Romero-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
-
 ---
 
 ## 🧑‍🔬 Sobre Mí
@@ -66,37 +65,32 @@ Mi objetivo es contribuir al avance de la **Transformación Digital** en sectore
 ## 🛠️ Stack Tecnológico
 
 <table align="center">
-  <tr>
-    <td align="center"><b>Lenguajes</b></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C">
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white" alt="C++">
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart">
-      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white" alt="MATLAB">
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP">
-      <img src="https://img.shields.io/badge/HTML/CSS-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML/CSS">
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Desarrollo & Frameworks</b></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white" alt="Arduino">
-      <img src="https://img.shields.io/badge/Latex-47A141?style=flat&logo=latex&logoColor=white" alt="Latex">
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Ciencia de Datos & ML</b></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow">
-      <img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white" alt="Keras">
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
-    </td>
-  </tr>
+
+<tr>
+<td align="center"><strong>Lenguajes</strong></td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,c,dart,matlab,php" />
+</td>
+</tr>
+
+<tr>
+<td align="center"><strong>Frameworks & Tools</strong></td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=flutter,arduino,git,linux,latex" />
+</td>
+</tr>
+
+<tr>
+<td align="center"><strong>Data Science & ML</strong></td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow" />
+<img src="https://cdn.simpleicons.org/keras/D00000" height="48"/>
+<img src="https://cdn.simpleicons.org/numpy/013243" height="48"/>
+<img src="https://cdn.simpleicons.org/pandas/150458" height="48"/>
+<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="48"/>
+</td>
+</tr>
+
 </table>
 
 ---
