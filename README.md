@@ -107,8 +107,10 @@ Mi objetivo es contribuir al avance de la **Transformación Digital** en sectore
 
 ---
 
-## 📄 Publicaciones Seleccionadas
-
+## 📄 Publicaciones:
+*   **Context-Aware Software-Defined Wireless Networks: An AI-Based Approach to Deal with QoS.** *Future Internet*, 2026.
+*   **An Implementation of Software Defined Wireless Networks to Support IoT Applications.** *IEEE Explorer*, 2026.
+*   **Software Defined Wireless Networks Considering QoS.** *Revista Abierta de Informática Aplicada*, 2025.
 *   **Feature extraction of EEG signals in the time-frequency domain of rehabilitation task for motor imagery brain-computer interface in upper limbs.** *Journal of Theoretical and Applied Information Technology*, 2024.
 *   **Detection of myocardial infarction using multi-lead ECG and a deep CNN model.** *AmI-TIC*, 2024.
 *   **Exoesqueleto robótico para la rehabilitación del miembro superior del paciente hemipléjico.** *Revista de Ingeniería Mecánica*, 2020.
