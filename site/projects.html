@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos — Dainier González Romero</title>
+  <meta name="description" content="Open-source projects by Dainier González Romero: AI-based QoS for software-defined WiFi networks and real-time IoT task scheduling in the Edge–Fog–Cloud continuum.">
+  <meta name="author" content="Dainier González Romero">
+  <link rel="canonical" href="https://dainiergonzalezromero.github.io/projects.html">
+  <meta name="google-site-verification" content="dstIu3s-8UFde_y1LSu0nnfXApPzEWDLtc8DrYnBWJE">
+  <meta name="theme-color" content="#002a8f">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Proyectos — Dainier González Romero">
+  <meta property="og:description" content="Open-source projects by Dainier González Romero: AI-based QoS for software-defined WiFi networks and real-time IoT task scheduling in the Edge–Fog–Cloud continuum.">
+  <meta property="og:url" content="https://dainiergonzalezromero.github.io/projects.html">
+  <meta property="og:image" content="https://dainiergonzalezromero.github.io/assets/img/profile.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // pick the language before painting: saved choice, else the browser's
+    (function () {
+      var l = null;
+      try { l = localStorage.getItem('lang'); } catch (e) {}
+      l = l || ((navigator.language || 'es').slice(0, 2) === 'es' ? 'es' : 'en');
+      document.documentElement.setAttribute('data-lang', l);
+      document.documentElement.setAttribute('lang', l);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Dainier González Romero</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+      <nav class="menu" id="menu">
+        <a href="index.html"><span lang="es">Inicio</span><span lang="en">Home</span></a>
+        <a href="news.html"><span lang="es">Noticias</span><span lang="en">News</span></a>
+        <a href="projects.html" class="active" aria-current="page"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+        <a href="publications.html"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+        <a href="experience.html"><span lang="es">Docencia y experiencia</span><span lang="en">Teaching & experience</span></a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="pagehead">
+      <div class="wrap">
+        <p class="eyebrow"><span lang="es">PROYECTOS</span><span lang="en">PROJECTS</span></p>
+        <h1><span lang="es">Proyectos</span><span lang="en">Projects</span></h1>
+        <p class="lead"><span lang="es">Código abierto de mis publicaciones, cada uno con su propia web.</span><span lang="en">Open-source code from my papers, each one with its own website.</span></p>
+      </div>
+    </section>
+    <section class="block">
+      <div class="wrap">
+        <div class="grid g2">
+          <article class="card proj2 fx reveal" style="--c:#3d6bb3">
+            <a class="pimg" href="https://dainiergonzalezromero.github.io/WiFi-QoS-NS3/"><img src="assets/img/projects/ca-sdwn.jpg" alt="Context-Aware Software-Defined Wireless Networks" width="900" height="473" loading="lazy"></a>
+            <div class="body">
+              <p class="kicker">Future Internet · 2026</p>
+              <h3><a href="https://dainiergonzalezromero.github.io/WiFi-QoS-NS3/">CA-SDWN · WiFi QoS with AI</a></h3>
+              <p lang="es">Un agente inteligente (Random Forest + optimización bayesiana) ajusta en tiempo real los parámetros EDCA de IEEE 802.11e. Reduce hasta un 55 % el retardo y un 44 % la pérdida de paquetes en simulaciones NS-3.</p>
+              <p lang="en">An intelligent agent (Random Forest + Bayesian optimization) tunes IEEE 802.11e EDCA parameters on the fly. It cuts delay by up to 55% and packet loss by 44% in NS-3 simulations.</p>
+              <div class="chips"><span>NS-3</span><span>C++</span><span>Python</span><span>Machine Learning</span></div>
+              <div class="links">
+                <a href="https://dainiergonzalezromero.github.io/WiFi-QoS-NS3/"><i class="fas fa-globe" aria-hidden="true"></i> Web</a>
+                <a href="https://github.com/dainiergonzalezromero/WiFi-QoS-NS3" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+                <a href="https://doi.org/10.3390/fi18030162" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> Paper</a>
+              </div>
+            </div>
+          </article>
+          <article class="card proj2 fx reveal" style="--c:#e9711c">
+            <a class="pimg" href="https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/"><img src="assets/img/projects/rt-iot.jpg" alt="Allocation and scheduling of real-time IoT tasks in Edge, Fog and Cloud" width="900" height="473" loading="lazy"></a>
+            <div class="body">
+              <p class="kicker">Preprint · 2026</p>
+              <h3><a href="https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/">RT-IoT Scheduler</a></h3>
+              <p lang="es">Modelo de programación lineal entera, solución exacta con CPLEX y una heurística en C++ para asignar y planificar las tareas de sistemas IoT de tiempo real en Edge, Fog y Cloud. Escala hasta 3.000 tareas.</p>
+              <p lang="en">Integer linear programming model, exact solution with CPLEX and a C++ heuristic to allocate and schedule the tasks of real-time IoT systems across Edge, Fog and Cloud. Scales up to 3,000 tasks.</p>
+              <div class="chips"><span>ILP</span><span>CPLEX</span><span>C++</span><span>Heuristics</span></div>
+              <div class="links">
+                <a href="https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/"><i class="fas fa-globe" aria-hidden="true"></i> Web</a>
+                <a href="https://github.com/dainiergonzalezromero/Digital-Twin-Task-Scheduler" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Dainier González Romero</span>
+      <span><a href="https://github.com/dainiergonzalezromero" target="_blank" rel="noopener">GitHub</a> · <a href="https://orcid.org/0000-0002-2932-4389" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?user=GxNog-MAAAAJ" target="_blank" rel="noopener">Scholar</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

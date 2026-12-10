@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap index: the personal page plus the sitemap of each project site. Add new projects here. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://dainiergonzalezromero.github.io/sitemap-home.xml</loc><lastmod>2026-12-10</lastmod></sitemap>
+  <sitemap><loc>https://dainiergonzalezromero.github.io/WiFi-QoS-NS3/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/sitemap.xml</loc></sitemap>
+</sitemapindex>
