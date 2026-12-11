@@ -1,9 +1,3 @@
-# Archivos personales que no se publican
-site/IMG_*.JPG
-site/bibtex
-
-# Vista previa local de las tarjetas
-preview.html
-
 __pycache__/
 .DS_Store
+.claude/
